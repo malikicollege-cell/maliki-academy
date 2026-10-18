@@ -1,0 +1,13 @@
+node_modules
+.next
+.git
+dev.log
+server.log
+backup-*
+screenshots
+tool-results
+*.db-journal
+uploads/tmp-pages
+certificates/preview-*.pdf
+db/custom.db
+!.z-ai-config
